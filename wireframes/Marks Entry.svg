@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1080" viewBox="0 0 1440 1080" font-family="Inter, -apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, sans-serif">
+  
+  <rect x="0" y="0" width="1440" height="1080" fill="#F8FAFC" />
+
+  
+  <g id="Sidebar">
+    <rect x="0" y="0" width="260" height="1080" fill="#102A43" />
+    <line x1="260" y1="0" x2="260" y2="1080" stroke="#1E3A5F" stroke-width="1" />
+
+    <rect x="24" y="24" width="36" height="36" rx="8" fill="#6D28D9" />
+    <text x="42" y="48" fill="#FFFFFF" font-size="16" font-weight="700" text-anchor="middle">E</text>
+    <text x="72" y="42" fill="#FFFFFF" font-size="18" font-weight="700">EduTrack</text>
+    <text x="72" y="57" fill="#94A3B8" font-size="9" font-weight="600" letter-spacing="1.5">CAMPUS WORKSPACE</text>
+
+    <g id="Nav_Items">
+      <rect x="16" y="96" width="228" height="42" rx="8" fill="transparent" />
+      <text x="44" y="122" fill="#CBD5E1" font-size="14" font-weight="500">Overview</text>
+
+      <rect x="16" y="146" width="228" height="42" rx="8" fill="transparent" />
+      <text x="44" y="172" fill="#CBD5E1" font-size="14" font-weight="500">My courses</text>
+
+      <rect x="16" y="196" width="228" height="42" rx="8" fill="transparent" />
+      <text x="44" y="222" fill="#CBD5E1" font-size="14" font-weight="500">Attendance</text>
+
+      <rect x="16" y="246" width="228" height="42" rx="8" fill="transparent" />
+      <text x="44" y="272" fill="#CBD5E1" font-size="14" font-weight="500">Assignments</text>
+
+      
+      <rect x="16" y="296" width="228" height="42" rx="8" fill="#6D28D9" />
+      <text x="44" y="322" fill="#FFFFFF" font-size="14" font-weight="600">Marks &amp; grades</text>
+    </g>
+
+    <g id="Sidebar_Footer">
+      <rect x="20" y="830" width="220" height="104" rx="10" fill="#183654" />
+      <text x="36" y="858" fill="#FFFFFF" font-size="13" font-weight="600">Here to help</text>
+      <text x="36" y="878" fill="#94A3B8" font-size="11">Find guides for your</text>
+      <text x="36" y="894" fill="#94A3B8" font-size="11">academic workspace.</text>
+      <text x="36" y="918" fill="#C4B5FD" font-size="11" font-weight="600">Visit help center →</text>
+
+      <line x1="20" y1="956" x2="240" y2="956" stroke="#1E3A5F" stroke-width="1" />
+      <text x="36" y="990" fill="#CBD5E1" font-size="13" font-weight="500">Settings</text>
+      <text x="36" y="1024" fill="#94A3B8" font-size="13" font-weight="500">Sign out →</text>
+    </g>
+  </g>
+
+  
+  <g id="Top_Bar">
+    <rect x="260" y="0" width="1180" height="72" fill="#FFFFFF" />
+    <line x1="260" y1="72" x2="1440" y2="72" stroke="#E2E8F0" stroke-width="1" />
+
+    <rect x="296" y="18" width="340" height="36" rx="8" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1" />
+    <text x="314" y="41" fill="#64748B" font-size="13">Search your workspace…</text>
+
+    <circle cx="1264" cy="36" r="18" fill="#EDE9FE" />
+    <text x="1264" y="41" fill="#6D28D9" font-size="12" font-weight="700" text-anchor="middle">SW</text>
+    <text x="1292" y="33" fill="#0F172A" font-size="13" font-weight="600">Dr. Sarah Wilson</text>
+    <text x="1292" y="49" fill="#64748B" font-size="11">Teacher account</text>
+  </g>
+
+  
+  <g id="Main_Content">
+    <text x="296" y="112" fill="#6D28D9" font-size="12" font-weight="600">Teacher workspace</text>
+    <text x="296" y="144" fill="#0F172A" font-size="26" font-weight="700">Marks Entry</text>
+    <text x="296" y="168" fill="#64748B" font-size="14">Enter student assignment marks and verify calculated grades.</text>
+
+    
+    <rect x="1244" y="114" width="160" height="42" rx="8" fill="#6D28D9" />
+    <text x="1324" y="140" fill="#FFFFFF" font-size="14" font-weight="600" text-anchor="middle">Save Marks</text>
+
+    
+    <rect x="296" y="196" width="1108" height="92" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+
+    
+    <text x="320" y="222" fill="#475569" font-size="11" font-weight="700" letter-spacing="0.6">COURSE</text>
+    <rect x="320" y="232" width="380" height="40" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+    <text x="338" y="257" fill="#0F172A" font-size="13" font-weight="500">CS201 · Data Structures</text>
+    <text x="680" y="257" fill="#64748B" font-size="12">▼</text>
+
+    
+    <text x="724" y="222" fill="#475569" font-size="11" font-weight="700" letter-spacing="0.6">ASSIGNMENT / ASSESSMENT</text>
+    <rect x="724" y="232" width="440" height="40" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+    <text x="742" y="257" fill="#0F172A" font-size="13" font-weight="500">Binary Search Trees (Max: 20)</text>
+    <text x="1144" y="257" fill="#64748B" font-size="12">▼</text>
+
+    <rect x="1240" y="232" width="140" height="40" rx="8" fill="#EDE9FE" />
+    <text x="1310" y="257" fill="#6D28D9" font-size="13" font-weight="600" text-anchor="middle">Max Marks: 20</text>
+
+    
+    <rect x="296" y="308" width="1108" height="676" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+
+    <rect x="297" y="309" width="1106" height="48" rx="11" fill="#F1F5F9" />
+    <line x1="296" y1="357" x2="1404" y2="357" stroke="#E2E8F0" stroke-width="1" />
+
+    <text x="324" y="338" fill="#475569" font-size="11" font-weight="700" letter-spacing="0.8">STUDENT ID</text>
+    <text x="520" y="338" fill="#475569" font-size="11" font-weight="700" letter-spacing="0.8">STUDENT NAME</text>
+    <text x="920" y="338" fill="#475569" font-size="11" font-weight="700" letter-spacing="0.8">MARKS INPUT (OUT OF 20)</text>
+    <text x="1220" y="338" fill="#475569" font-size="11" font-weight="700" letter-spacing="0.8">GRADE</text>
+
+    
+    <g id="Marks_Row_1">
+      <text x="324" y="402" fill="#102A43" font-size="13" font-weight="600">ET2024-018</text>
+      <text x="520" y="402" fill="#0F172A" font-size="14" font-weight="600">Alex Morgan</text>
+      <rect x="920" y="378" width="110" height="36" rx="8" fill="#FFFFFF" stroke="#6D28D9" stroke-width="1.5" />
+      <text x="975" y="401" fill="#0F172A" font-size="14" font-weight="600" text-anchor="middle">18</text>
+      <text x="1042" y="401" fill="#64748B" font-size="13">/ 20</text>
+      <rect x="1220" y="382" width="44" height="28" rx="6" fill="#EDE9FE" />
+      <text x="1242" y="401" fill="#6D28D9" font-size="13" font-weight="700" text-anchor="middle">A</text>
+      <line x1="296" y1="434" x2="1404" y2="434" stroke="#E2E8F0" stroke-width="1" />
+    </g>
+
+    
+    <g id="Marks_Row_2">
+      <text x="324" y="478" fill="#102A43" font-size="13" font-weight="600">ET2024-019</text>
+      <text x="520" y="478" fill="#0F172A" font-size="14" font-weight="600">Emma Wilson</text>
+      <rect x="920" y="454" width="110" height="36" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+      <text x="975" y="477" fill="#0F172A" font-size="14" font-weight="600" text-anchor="middle">17</text>
+      <text x="1042" y="477" fill="#64748B" font-size="13">/ 20</text>
+      <rect x="1220" y="458" width="44" height="28" rx="6" fill="#EDE9FE" />
+      <text x="1242" y="477" fill="#6D28D9" font-size="13" font-weight="700" text-anchor="middle">A</text>
+      <line x1="296" y1="510" x2="1404" y2="510" stroke="#E2E8F0" stroke-width="1" />
+    </g>
+
+    
+    <g id="Marks_Row_3">
+      <text x="324" y="554" fill="#102A43" font-size="13" font-weight="600">ET2024-021</text>
+      <text x="520" y="554" fill="#0F172A" font-size="14" font-weight="600">Olivia Chen</text>
+      <rect x="920" y="530" width="110" height="36" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+      <text x="975" y="553" fill="#0F172A" font-size="14" font-weight="600" text-anchor="middle">19</text>
+      <text x="1042" y="553" fill="#64748B" font-size="13">/ 20</text>
+      <rect x="1220" y="534" width="44" height="28" rx="6" fill="#DCFCE7" />
+      <text x="1242" y="553" fill="#166534" font-size="13" font-weight="700" text-anchor="middle">A+</text>
+      <line x1="296" y1="586" x2="1404" y2="586" stroke="#E2E8F0" stroke-width="1" />
+    </g>
+
+    
+    <g id="Marks_Row_4">
+      <text x="324" y="630" fill="#102A43" font-size="13" font-weight="600">ET2024-025</text>
+      <text x="520" y="630" fill="#0F172A" font-size="14" font-weight="600">Daniel Kim</text>
+      <rect x="920" y="606" width="110" height="36" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+      <text x="975" y="629" fill="#0F172A" font-size="14" font-weight="600" text-anchor="middle">15</text>
+      <text x="1042" y="629" fill="#64748B" font-size="13">/ 20</text>
+      <rect x="1220" y="610" width="44" height="28" rx="6" fill="#E0F2FE" />
+      <text x="1242" y="629" fill="#0369A1" font-size="13" font-weight="700" text-anchor="middle">B</text>
+      <line x1="296" y1="662" x2="1404" y2="662" stroke="#E2E8F0" stroke-width="1" />
+    </g>
+
+    
+    <g id="Marks_Row_5">
+      <text x="324" y="706" fill="#102A43" font-size="13" font-weight="600">ET2024-026</text>
+      <text x="520" y="706" fill="#0F172A" font-size="14" font-weight="600">Ava Robinson</text>
+      <rect x="920" y="682" width="110" height="36" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+      <text x="975" y="705" fill="#0F172A" font-size="14" font-weight="600" text-anchor="middle">16</text>
+      <text x="1042" y="705" fill="#64748B" font-size="13">/ 20</text>
+      <rect x="1220" y="686" width="44" height="28" rx="6" fill="#EDE9FE" />
+      <text x="1242" y="705" fill="#6D28D9" font-size="13" font-weight="700" text-anchor="middle">A</text>
+      <line x1="296" y1="738" x2="1404" y2="738" stroke="#E2E8F0" stroke-width="1" />
+    </g>
+
+    
+    <g id="Marks_Row_6">
+      <text x="324" y="782" fill="#102A43" font-size="13" font-weight="600">ET2024-027</text>
+      <text x="520" y="782" fill="#0F172A" font-size="14" font-weight="600">Lucas Bennett</text>
+      <rect x="920" y="758" width="110" height="36" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+      <text x="975" y="781" fill="#94A3B8" font-size="13" text-anchor="middle">--</text>
+      <text x="1042" y="781" fill="#64748B" font-size="13">/ 20</text>
+      <rect x="1220" y="762" width="44" height="28" rx="6" fill="#F1F5F9" />
+      <text x="1242" y="781" fill="#64748B" font-size="13" font-weight="600" text-anchor="middle">—</text>
+      <line x1="296" y1="814" x2="1404" y2="814" stroke="#E2E8F0" stroke-width="1" />
+    </g>
+
+    
+    <text x="324" y="925" fill="#64748B" font-size="13">Class Average: 17.0 / 20 (85%)</text>
+    <rect x="1220" y="902" width="160" height="40" rx="8" fill="#6D28D9" />
+    <text x="1300" y="927" fill="#FFFFFF" font-size="14" font-weight="600" text-anchor="middle">Save Marks</text>
+  </g>
+</svg>

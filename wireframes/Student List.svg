@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1080" viewBox="0 0 1440 1080" font-family="Inter, -apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, sans-serif">
+  
+  <rect x="0" y="0" width="1440" height="1080" fill="#F8FAFC" />
+
+  
+  <g id="Sidebar">
+    <rect x="0" y="0" width="260" height="1080" fill="#102A43" />
+    <line x1="260" y1="0" x2="260" y2="1080" stroke="#1E3A5F" stroke-width="1" />
+
+    
+    <rect x="24" y="24" width="36" height="36" rx="8" fill="#6D28D9" />
+    <text x="42" y="48" fill="#FFFFFF" font-size="16" font-weight="700" text-anchor="middle">E</text>
+    <text x="72" y="42" fill="#FFFFFF" font-size="18" font-weight="700">EduTrack</text>
+    <text x="72" y="57" fill="#94A3B8" font-size="9" font-weight="600" letter-spacing="1.5">CAMPUS WORKSPACE</text>
+
+    
+    <g id="Nav_Items">
+      <rect x="16" y="96" width="228" height="42" rx="8" fill="transparent" />
+      <text x="44" y="122" fill="#CBD5E1" font-size="14" font-weight="500">Overview</text>
+
+      
+      <rect x="16" y="146" width="228" height="42" rx="8" fill="#6D28D9" />
+      <text x="44" y="172" fill="#FFFFFF" font-size="14" font-weight="600">Student management</text>
+
+      <rect x="16" y="196" width="228" height="42" rx="8" fill="transparent" />
+      <text x="44" y="222" fill="#CBD5E1" font-size="14" font-weight="500">Teacher management</text>
+
+      <rect x="16" y="246" width="228" height="42" rx="8" fill="transparent" />
+      <text x="44" y="272" fill="#CBD5E1" font-size="14" font-weight="500">Course management</text>
+
+      <rect x="16" y="296" width="228" height="42" rx="8" fill="transparent" />
+      <text x="44" y="322" fill="#CBD5E1" font-size="14" font-weight="500">Academic reports</text>
+    </g>
+
+    
+    <g id="Sidebar_Footer">
+      <rect x="20" y="830" width="220" height="104" rx="10" fill="#183654" />
+      <text x="36" y="858" fill="#FFFFFF" font-size="13" font-weight="600">Here to help</text>
+      <text x="36" y="878" fill="#94A3B8" font-size="11">Find guides for your</text>
+      <text x="36" y="894" fill="#94A3B8" font-size="11">academic workspace.</text>
+      <text x="36" y="918" fill="#C4B5FD" font-size="11" font-weight="600">Visit help center →</text>
+
+      <line x1="20" y1="956" x2="240" y2="956" stroke="#1E3A5F" stroke-width="1" />
+      <text x="36" y="990" fill="#CBD5E1" font-size="13" font-weight="500">Settings</text>
+      <text x="36" y="1024" fill="#94A3B8" font-size="13" font-weight="500">Sign out →</text>
+    </g>
+  </g>
+
+  
+  <g id="Top_Bar">
+    <rect x="260" y="0" width="1180" height="72" fill="#FFFFFF" />
+    <line x1="260" y1="72" x2="1440" y2="72" stroke="#E2E8F0" stroke-width="1" />
+
+    <rect x="296" y="18" width="340" height="36" rx="8" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1" />
+    <text x="314" y="41" fill="#64748B" font-size="13">Search your workspace…</text>
+
+    <circle cx="1272" cy="36" r="18" fill="#EDE9FE" />
+    <text x="1272" y="41" fill="#6D28D9" font-size="12" font-weight="700" text-anchor="middle">PS</text>
+    <text x="1300" y="33" fill="#0F172A" font-size="13" font-weight="600">Priya Sharma</text>
+    <text x="1300" y="49" fill="#64748B" font-size="11">Admin account</text>
+  </g>
+
+  
+  <g id="Main_Content">
+    <text x="296" y="112" fill="#6D28D9" font-size="12" font-weight="600">Admin workspace</text>
+    <text x="296" y="144" fill="#0F172A" font-size="26" font-weight="700">Student List</text>
+    <text x="296" y="168" fill="#64748B" font-size="14">Manage enrolled students, filter by course or status, and add new records.</text>
+
+    
+    <rect x="1244" y="114" width="160" height="42" rx="8" fill="#6D28D9" />
+    <text x="1324" y="140" fill="#FFFFFF" font-size="14" font-weight="600" text-anchor="middle">+ Add Student</text>
+
+    
+    <rect x="296" y="196" width="1108" height="76" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+
+    
+    <rect x="316" y="214" width="440" height="40" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+    <text x="334" y="239" fill="#64748B" font-size="13">Search by Student Name or Student ID…</text>
+
+    
+    <rect x="776" y="214" width="280" height="40" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+    <text x="794" y="239" fill="#0F172A" font-size="13">Course: All Courses</text>
+    <text x="1036" y="239" fill="#64748B" font-size="12">▼</text>
+
+    
+    <rect x="1076" y="214" width="220" height="40" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+    <text x="1094" y="239" fill="#0F172A" font-size="13">Status: All</text>
+    <text x="1276" y="239" fill="#64748B" font-size="12">▼</text>
+
+    
+    <rect x="1312" y="214" width="72" height="40" rx="8" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
+    <text x="1348" y="239" fill="#334155" font-size="13" font-weight="500" text-anchor="middle">Reset</text>
+
+    
+    <rect x="296" y="292" width="1108" height="680" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+
+    
+    <rect x="297" y="293" width="1106" height="48" rx="11" fill="#F1F5F9" />
+    <line x1="296" y1="341" x2="1404" y2="341" stroke="#E2E8F0" stroke-width="1" />
+    <text x="324" y="322" fill="#475569" font-size="11" font-weight="700" letter-spacing="0.8">STUDENT ID</text>
+    <text x="500" y="322" fill="#475569" font-size="11" font-weight="700" letter-spacing="0.8">NAME</text>
+    <text x="770" y="322" fill="#475569" font-size="11" font-weight="700" letter-spacing="0.8">COURSE</text>
+    <text x="1050" y="322" fill="#475569" font-size="11" font-weight="700" letter-spacing="0.8">SEMESTER</text>
+    <text x="1230" y="322" fill="#475569" font-size="11" font-weight="700" letter-spacing="0.8">STATUS</text>
+
+    
+    <g id="Row_1">
+      <text x="324" y="382" fill="#102A43" font-size="13" font-weight="600">ET2024-018</text>
+      <text x="500" y="376" fill="#0F172A" font-size="14" font-weight="600">Alex Morgan</text>
+      <text x="500" y="394" fill="#64748B" font-size="12">alex.m@college.edu</text>
+      <text x="770" y="382" fill="#334155" font-size="13">B.Sc. Computer Science</text>
+      <text x="1050" y="382" fill="#334155" font-size="13">Semester 04</text>
+      <rect x="1230" y="364" width="76" height="26" rx="13" fill="#DCFCE7" />
+      <text x="1268" y="381" fill="#166534" font-size="12" font-weight="600" text-anchor="middle">Active</text>
+      <line x1="296" y1="413" x2="1404" y2="413" stroke="#E2E8F0" stroke-width="1" />
+    </g>
+
+    
+    <g id="Row_2">
+      <text x="324" y="454" fill="#102A43" font-size="13" font-weight="600">ET2024-019</text>
+      <text x="500" y="448" fill="#0F172A" font-size="14" font-weight="600">Emma Wilson</text>
+      <text x="500" y="466" fill="#64748B" font-size="12">emma.w@college.edu</text>
+      <text x="770" y="454" fill="#334155" font-size="13">BBA Business Admin.</text>
+      <text x="1050" y="454" fill="#334155" font-size="13">Semester 04</text>
+      <rect x="1230" y="436" width="76" height="26" rx="13" fill="#DCFCE7" />
+      <text x="1268" y="453" fill="#166534" font-size="12" font-weight="600" text-anchor="middle">Active</text>
+      <line x1="296" y1="485" x2="1404" y2="485" stroke="#E2E8F0" stroke-width="1" />
+    </g>
+
+    
+    <g id="Row_3">
+      <text x="324" y="526" fill="#102A43" font-size="13" font-weight="600">ET2024-020</text>
+      <text x="500" y="520" fill="#0F172A" font-size="14" font-weight="600">Liam Anderson</text>
+      <text x="500" y="538" fill="#64748B" font-size="12">liam.a@college.edu</text>
+      <text x="770" y="526" fill="#334155" font-size="13">B.Tech. Engineering</text>
+      <text x="1050" y="526" fill="#334155" font-size="13">Semester 02</text>
+      <rect x="1230" y="508" width="76" height="26" rx="13" fill="#DCFCE7" />
+      <text x="1268" y="525" fill="#166534" font-size="12" font-weight="600" text-anchor="middle">Active</text>
+      <line x1="296" y1="557" x2="1404" y2="557" stroke="#E2E8F0" stroke-width="1" />
+    </g>
+
+    
+    <g id="Row_4">
+      <text x="324" y="598" fill="#102A43" font-size="13" font-weight="600">ET2024-021</text>
+      <text x="500" y="592" fill="#0F172A" font-size="14" font-weight="600">Olivia Chen</text>
+      <text x="500" y="610" fill="#64748B" font-size="12">olivia.c@college.edu</text>
+      <text x="770" y="598" fill="#334155" font-size="13">B.Sc. Computer Science</text>
+      <text x="1050" y="598" fill="#334155" font-size="13">Semester 04</text>
+      <rect x="1230" y="580" width="76" height="26" rx="13" fill="#DCFCE7" />
+      <text x="1268" y="597" fill="#166534" font-size="12" font-weight="600" text-anchor="middle">Active</text>
+      <line x1="296" y1="629" x2="1404" y2="629" stroke="#E2E8F0" stroke-width="1" />
+    </g>
+
+    
+    <g id="Row_5">
+      <text x="324" y="670" fill="#102A43" font-size="13" font-weight="600">ET2024-022</text>
+      <text x="500" y="664" fill="#0F172A" font-size="14" font-weight="600">Noah Patel</text>
+      <text x="500" y="682" fill="#64748B" font-size="12">noah.p@college.edu</text>
+      <text x="770" y="670" fill="#334155" font-size="13">B.Com. Commerce</text>
+      <text x="1050" y="670" fill="#334155" font-size="13">Semester 06</text>
+      <rect x="1230" y="652" width="84" height="26" rx="13" fill="#FEF3C7" />
+      <text x="1272" y="669" fill="#92400E" font-size="12" font-weight="600" text-anchor="middle">On Leave</text>
+      <line x1="296" y1="701" x2="1404" y2="701" stroke="#E2E8F0" stroke-width="1" />
+    </g>
+
+    
+    <g id="Row_6">
+      <text x="324" y="742" fill="#102A43" font-size="13" font-weight="600">ET2024-023</text>
+      <text x="500" y="736" fill="#0F172A" font-size="14" font-weight="600">Sophia Martinez</text>
+      <text x="500" y="754" fill="#64748B" font-size="12">sophia.m@college.edu</text>
+      <text x="770" y="742" fill="#334155" font-size="13">B.Sc. Computer Science</text>
+      <text x="1050" y="742" fill="#334155" font-size="13">Semester 02</text>
+      <rect x="1230" y="724" width="76" height="26" rx="13" fill="#DCFCE7" />
+      <text x="1268" y="741" fill="#166534" font-size="12" font-weight="600" text-anchor="middle">Active</text>
+      <line x1="296" y1="773" x2="1404" y2="773" stroke="#E2E8F0" stroke-width="1" />
+    </g>
+
+    
+    <g id="Row_7">
+      <text x="324" y="814" fill="#102A43" font-size="13" font-weight="600">ET2024-024</text>
+      <text x="500" y="808" fill="#0F172A" font-size="14" font-weight="600">Ethan Brooks</text>
+      <text x="500" y="826" fill="#64748B" font-size="12">ethan.b@college.edu</text>
+      <text x="770" y="814" fill="#334155" font-size="13">B.Tech. Engineering</text>
+      <text x="1050" y="814" fill="#334155" font-size="13">Semester 04</text>
+      <rect x="1230" y="796" width="84" height="26" rx="13" fill="#F1F5F9" />
+      <text x="1272" y="813" fill="#475569" font-size="12" font-weight="600" text-anchor="middle">Inactive</text>
+      <line x1="296" y1="845" x2="1404" y2="845" stroke="#E2E8F0" stroke-width="1" />
+    </g>
+
+    
+    <text x="324" y="925" fill="#64748B" font-size="13">Showing 1 to 7 of 1,248 students</text>
+    <rect x="1192" y="904" width="88" height="34" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+    <text x="1236" y="926" fill="#334155" font-size="13" text-anchor="middle">Previous</text>
+    <rect x="1292" y="904" width="88" height="34" rx="6" fill="#6D28D9" />
+    <text x="1336" y="926" fill="#FFFFFF" font-size="13" font-weight="600" text-anchor="middle">Next →</text>
+  </g>
+</svg>
