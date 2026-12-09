@@ -1,19 +1,16 @@
+# EduTrack – Student Management and Academic Tracking System
 
-# EduTrack – Student Management System
+A web-based academic management platform designed to organize student information, attendance, courses, assignments, and academic performance through dedicated dashboards.
 
-## 1. About the Project
+## 1. Project Overview
 
-EduTrack is a web-based Student Management System designed to simplify academic and administrative activities in educational institutions.
-
-It provides a centralized platform where administrators, teachers, and students can manage and access academic information through separate dashboards.
+EduTrack is designed to provide a centralized platform for educational institutions. It aims to simplify academic administration and improve access to student information for administrators, teachers, and students.
 
 ## 2. Problem Statement
 
-Traditional student management involves maintaining student records, attendance, assignments, examination marks, and academic reports manually.
+Traditional student management often involves maintaining academic records, attendance, assignments, and examination results manually. This can lead to duplicated information, time consumption, and difficulties in tracking student progress.
 
-This can lead to time consumption, data duplication, and difficulty accessing information.
-
-EduTrack aims to organize these activities through a centralized digital platform.
+EduTrack aims to address these challenges through a centralized digital management system.
 
 ## 3. Project Objectives
 
@@ -21,131 +18,218 @@ EduTrack aims to organize these activities through a centralized digital platfor
 - Simplify attendance tracking.
 - Organize courses and assignments.
 - Maintain academic performance records.
-- Provide separate dashboards for different users.
-- Improve access to student information.
-- Generate organized academic reports.
+- Provide role-specific dashboards.
+- Improve access to academic information.
+- Support organized academic reporting.
 
 ## 4. User Roles
 
-### Admin
+**Admin**
 - Manage students and teachers.
 - Manage courses and enrolments.
 - Monitor academic activities.
-- Access administrative information.
 
-### Teacher
-- View student lists.
+**Teacher**
+- View student information.
 - Record attendance.
 - Manage assignments.
 - Enter marks and grades.
-- Monitor student performance.
 
-### Student
-- View personal profile.
+**Student**
+- View personal academic information.
 - Check attendance.
-- View course details.
-- Access assignments.
-- Check academic performance and reports.
+- View courses and assignments.
+- Access academic performance information.
 
-## 5. Main Features
+## 5. Technology Stack
 
-- Login and authentication
-- Admin Dashboard
-- Teacher Dashboard
-- Student Dashboard
-- Student Management
-- Course Management
-- Attendance Management
-- Assignment Management
-- Marks and Grades
-- Academic Reports
+| Layer | Technology |
+|---|---|
+| Frontend | React.js |
+| Frontend tooling | Vite |
+| Styling | CSS |
+| Backend | Node.js |
+| Backend framework | Express.js |
+| Database | PostgreSQL |
+| API communication | REST API |
+| Version control | Git and GitHub |
 
-## 6. Project Repository Structure
+## 6. Main Features and Current Implementation
+
+- Login interface with Admin, Teacher, and Student selection.
+- Admin dashboard interface.
+- Teacher dashboard interface.
+- Student dashboard interface.
+- Reusable dashboard layout and sidebar navigation.
+- Responsive styling foundation.
+- Express backend health endpoint.
+- PostgreSQL database connection.
+- Core database tables.
+
+**Development note:** The login currently uses demonstration logic. Real authentication, role-based permissions, and complete data-driven management features are not yet implemented.
+
+## 7. Repository Structure
 
 ```text
 EduTrack/
 │
-├── README.md
+├── backend/
+│   ├── db.js
+│   ├── server.js
+│   ├── schema.sql
+│   ├── package.json
+│   └── package-lock.json
+│
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   │   ├── assets/
+│   │   ├── components/
+│   │   ├── pages/
+│   │   ├── services/
+│   │   ├── App.jsx
+│   │   ├── App.css
+│   │   └── Dashboard.css
+│   ├── package.json
+│   └── vite.config.js
 │
 ├── docs/
 │   └── week-2/
-│       ├── user-flows.pdf
-│       ├── ER-diagram.pdf
-│       ├── database-tables.pdf
-│       ├── API-plan.pdf
-│       └── week-2-learning-notes.pdf
 │
 ├── wireframes/
-│   ├── Student List.svg
-│   ├── Course Details.svg
-│   ├── Attendance Entry.svg
-│   ├── Assignment Management.svg
-│   ├── Marks Entry.svg
-│   └── Report View.svg
 │
-└── ui-design/
-    ├── Login.pdf
-    ├── Admin Dashboard.pdf
-    ├── Teacher Dashboard.pdf
-    └── Student Dashboard.pdf
+├── ui-design/
+│
+├── .gitignore
+└── README.md
 ```
 
-## 7. Database Planning
+## 8. Database
 
-The proposed database includes the following tables:
+The PostgreSQL database is named `edutrack`.
+
+The current core schema contains:
 
 1. Users
 2. Students
 3. Teachers
 4. Courses
 5. Enrolments
-6. Attendance
-7. Assignments
-8. Submissions
-9. Marks and Grades
 
-Database planning and relationships are documented in the `docs/week-2/` folder.
+Database planning, relationships, and supporting documentation are available in `docs/week-2/`.
 
-## 8. Technology Stack
+## 9. Installation and Setup
 
-The final technology stack will be updated as development progresses.
+### Prerequisites
 
-## 9. Project Development Progress
+- Node.js and npm
+- PostgreSQL
+- Git
+- Visual Studio Code
 
-### Week 1
-- Project planning
-- Requirement identification
-- Initial project structure
+### Step 1: Clone the repository
 
-### Week 2
-- Login page design
-- Admin dashboard design
-- Teacher dashboard design
-- Student dashboard design
-- Database table planning
-- ER diagram
-- User workflows
-- API planning
-- Six additional wireframes
-- Week 2 documentation
+```bash
+git clone https://github.com/SATYANISTHA/EduTrack.git
+cd EduTrack
+```
 
-## 10. Future Enhancements
+### Step 2: Start the backend
 
-- Smart student performance prediction
-- Attendance analytics
-- Gamification and student engagement
-- AI-powered chatbot
-- Parent dashboard
-- Personalized learning goals
-- Automated academic reports
+```bash
+cd backend
+npm install
+```
 
-## 11. Project Status
+Create a `.env` file inside the backend folder:
 
-**Current Stage:** Week 2 – Planning, Documentation and UI Design.
+```env
+DB_USER=postgres
+DB_HOST=localhost
+DB_NAME=edutrack
+DB_PASSWORD=YOUR_POSTGRES_PASSWORD
+DB_PORT=5432
+```
 
-The project is currently under development.
+Replace the password placeholder with your own PostgreSQL password.
+
+Start the backend:
+
+```bash
+node server.js
+```
+
+Backend URL: `http://localhost:5000`
+
+### Step 3: Start the frontend
+
+Open another terminal:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Frontend URL: `http://localhost:5173`
+
+## 10. API Testing
+
+The following endpoints are available:
+
+| Method | Endpoint | Purpose |
+|---|---|---|
+| GET | `/api/health` | Check backend status |
+| GET | `/api/db-test` | Test PostgreSQL connection |
+
+## 11. Project Development Progress
+
+### Week 1 – Planning and Initial UI Design
+- Requirement identification.
+- Project planning.
+- Login and dashboard design.
+- Initial project structure.
+
+### Week 2 – Documentation and Wireframes
+- User workflows.
+- Database table planning.
+- ER diagram.
+- REST API planning.
+- Six additional wireframes.
+- UI design documentation.
+
+### Week 3 – Frontend and Backend Foundation
+- React and Vite setup.
+- Login interface.
+- Admin, Teacher, and Student dashboard shells.
+- Reusable navigation layout.
+- Express backend setup.
+- Backend health API.
+- PostgreSQL connection.
+- Core database schema.
+- Frontend and backend integration testing.
+- GitHub source code upload.
+
+## 12. Future Enhancements
+
+- Complete authentication and role-based access.
+- Student and teacher management.
+- Attendance management.
+- Assignment and marks management.
+- Academic reports.
+- Student performance prediction.
+- Attendance analytics.
+- Gamification.
+- AI-powered chatbot.
+- Parent dashboard.
+- Personalized learning goals.
+
+## 13. Project Status
+
+**Current Stage:** Week 3 – Frontend and Backend Foundation.
+
+The frontend, backend, and PostgreSQL connection have been tested locally. Further development and deployment remain ongoing.
 
 ---
 
-### EduTrack
-*Making Student Management Smarter and Simpler.*
+**EduTrack – Making Student Management Smarter and Simpler.**
