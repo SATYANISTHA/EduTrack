@@ -231,5 +231,10 @@ The following endpoints are available:
 The frontend, backend, and PostgreSQL connection have been tested locally. Further development and deployment remain ongoing.
 
 ---
+## Live Demo
+
+EduTrack Frontend: https://edu-track-one-rust.vercel.app
+
+Note: The frontend is deployed. Backend and database currently run locally.
 
 **EduTrack – Making Student Management Smarter and Simpler.**
