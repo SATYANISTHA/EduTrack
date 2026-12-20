@@ -1,6 +1,7 @@
 
 import React, { useState } from "react";
 import "./Login.css";
+import API_URL from "../services/api";
 
 const ROLE_DATA = {
   admin: {
@@ -43,10 +44,11 @@ export default function Login({ onLoginSuccess }) {
   const [remember, setRemember] = useState(false);
   const [error, setError] = useState("");
   const [info, setInfo] = useState("");
+  const [loading, setLoading] = useState(false);
 
   const current = ROLE_DATA[role];
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     setError("");
     setInfo("");
@@ -56,26 +58,71 @@ export default function Login({ onLoginSuccess }) {
       return;
     }
 
-    if (password.length < 6) {
-      setError("Password must be at least 6 characters.");
+    if (!password) {
+      setError("Please enter your password.");
       return;
     }
 
-    onLoginSuccess({
-      role,
-      user: {
-        name: email.split("@")[0],
-        email: email.trim().toLowerCase(),
-      },
-    });
+    setLoading(true);
+
+    try {
+      const response = await fetch(`${API_URL}/auth/login`, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          email: email.trim().toLowerCase(),
+          password,
+        }),
+      });
+
+      const data = await response.json();
+
+      if (!response.ok) {
+        setError(data.message || "Login failed. Please try again.");
+        return;
+      }
+
+      if (
+        !data.user ||
+        !data.user.role ||
+        !data.token
+      ) {
+        setError("Invalid server response. Please try again.");
+        return;
+      }
+
+      const actualRole = data.user.role.toLowerCase();
+
+      if (actualRole !== role) {
+        setError("Please select the correct account role.");
+        return;
+      }
+
+      onLoginSuccess({
+        role: data.user.role,
+        user: data.user,
+        token: data.token,
+        remember,
+      });
+
+    } catch (error) {
+      console.error("Login error:", error);
+      setError("Cannot connect to the server. Please try again.");
+    } finally {
+      setLoading(false);
+    }
   };
 
   const handleForgot = () => {
     setError("");
+
     if (!email.trim()) {
       setError("Enter your email above first.");
       return;
     }
+
     setInfo("Password reset will be available in a future version.");
   };
 
@@ -98,6 +145,7 @@ export default function Login({ onLoginSuccess }) {
               Every student. Every milestone.
               <span> One workspace.</span>
             </h1>
+
             <p>
               Track attendance, grades, and academic progress
               seamlessly across your campus.
@@ -198,8 +246,12 @@ export default function Login({ onLoginSuccess }) {
             <span>Remember me</span>
           </label>
 
-          <button type="submit" className="submit-btn">
-            Log in to EduTrack →
+          <button
+            type="submit"
+            className="submit-btn"
+            disabled={loading}
+          >
+            {loading ? "Signing in..." : "Log in to EduTrack →"}
           </button>
 
           <p className="login-footer">

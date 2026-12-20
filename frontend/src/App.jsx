@@ -1,4 +1,3 @@
-
 import { useState, useEffect } from "react";
 import API_URL from "./services/api";
 
@@ -10,38 +9,71 @@ import Login from "./pages/Login";
 
 function App() {
   const [role, setRole] = useState(null);
+  const [user, setUser] = useState(null);
+  const [checkingSession, setCheckingSession] = useState(true);
 
   useEffect(() => {
-    fetch(`${API_URL}/health`)
-      .then((response) => response.json())
-      .then((data) => console.log("Backend:", data))
-      .catch((error) => console.error("Connection error:", error));
+    const savedToken =
+      sessionStorage.getItem("edutrack_token") ||
+      localStorage.getItem("edutrack_token");
+
+    if (!savedToken) {
+      setCheckingSession(false);
+      return;
+    }
+
+    fetch(`${API_URL}/auth/me`, {
+      headers: {
+        Authorization: `Bearer ${savedToken}`,
+      },
+    })
+      .then(async (response) => {
+        const data = await response.json();
+
+        if (!response.ok) {
+          throw new Error("Session expired");
+        }
+
+        setUser(data.user);
+        setRole(data.user.role);
+      })
+      .catch(() => {
+        sessionStorage.removeItem("edutrack_token");
+        localStorage.removeItem("edutrack_token");
+      })
+      .finally(() => {
+        setCheckingSession(false);
+      });
   }, []);
 
   const handleLogin = (data) => {
-    if (!data || !data.role) {
-      console.error("Login role is missing.");
+    if (!data || !data.token || !data.role) {
       return;
     }
 
-    const selectedRole = data.role.toLowerCase();
+    setUser(data.user);
+    setRole(data.role);
 
-    const validRoles = ["admin", "teacher", "student"];
-
-    if (!validRoles.includes(selectedRole)) {
-      console.error("Invalid role:", selectedRole);
-      return;
+    if (data.remember) {
+      localStorage.setItem("edutrack_token", data.token);
+      sessionStorage.removeItem("edutrack_token");
+    } else {
+      sessionStorage.setItem("edutrack_token", data.token);
+      localStorage.removeItem("edutrack_token");
     }
-
-    const formattedRole =
-      selectedRole.charAt(0).toUpperCase() + selectedRole.slice(1);
-
-    setRole(formattedRole);
   };
 
   const handleLogout = () => {
+    sessionStorage.removeItem("edutrack_token");
+    localStorage.removeItem("edutrack_token");
+
+    setUser(null);
     setRole(null);
   };
+
+  if (checkingSession) {
+    return <p>Checking your session...</p>;
+  }
 
   if (!role) {
     return <Login onLoginSuccess={handleLogin} />;
@@ -49,35 +81,20 @@ function App() {
 
   return (
     <DashboardLayout role={role}>
-      
-<button
-  onClick={handleLogout}
-  style={{
-    float: "right",
-    padding: "13px 28px",
-    background: "#e53945",
-    color: "#ffffff",
-    border: "none",
-    borderRadius: "10px",
-    cursor: "pointer",
-    fontSize: "15px",
-    fontWeight: "700",
-    boxShadow: "0 4px 12px rgba(229, 57, 69, 0.25)",
-    marginBottom: "22px",
-    transition: "all 0.3s ease",
-  }}
-  onMouseEnter={(e) => {
-    e.currentTarget.style.background = "#c62828";
-    e.currentTarget.style.transform = "translateY(-2px)";
-  }}
-  onMouseLeave={(e) => {
-    e.currentTarget.style.background = "#e53945";
-    e.currentTarget.style.transform = "translateY(0)";
-  }}
->
-  ↪ Logout
-</button>
-
+      <button
+        onClick={handleLogout}
+        style={{
+          padding: "10px 18px",
+          background: "#5b4bdb",
+          color: "white",
+          border: "none",
+          borderRadius: "8px",
+          cursor: "pointer",
+          margin: "10px",
+        }}
+      >
+        ↪ Logout
+      </button>
 
       {role === "Admin" && <AdminDashboard />}
       {role === "Teacher" && <TeacherDashboard />}

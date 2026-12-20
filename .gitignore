@@ -17,3 +17,5 @@ npm-debug.log*
 # Operating system
 .DS_Store
 Thumbs.db
+
+backend/createAdmin.js

@@ -238,3 +238,37 @@ EduTrack Frontend: https://edu-track-one-rust.vercel.app
 Note: The frontend is deployed. Backend and database currently run locally.
 
 **EduTrack – Making Student Management Smarter and Simpler.**
+
+## Week 4 – Authentication and Role-Based Access
+
+### Features Implemented
+- Admin, Teacher, and Student login
+- Password hashing using bcrypt
+- JWT-based authentication
+- Token verification middleware
+- Role-based access control
+- Admin-only user creation
+- User profile API
+- Remember Me functionality
+- Logout functionality
+- Frontend and backend integration
+- Role mismatch protection
+
+### Testing
+- Successful Admin login
+- Successful Teacher login
+- Successful Student login
+- Invalid password test
+- Empty login fields test
+- Unauthorized profile access test
+- Admin-only API access test
+- Role mismatch test
+- Session persistence after refresh
+
+### Technologies Used
+- React
+- Node.js
+- Express.js
+- PostgreSQL
+- bcrypt
+- JSON Web Token (JWT)
